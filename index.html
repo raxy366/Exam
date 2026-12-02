@@ -3,1218 +3,395 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<meta name="theme-color" content="#ffffff">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<title>ExamBro - CBT Exam Browser</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>APK MOD UJIAN SEMUA JENIS</title>
 
 <style>
-:root {
-    --primary: #087f88;
-    --primary-dark: #075d68;
-    --orange: #f07818;
-    --bg: #f8f8fa;
-    --text: #252a34;
-    --muted: #737b88;
-    --border: #e9e9ed;
-    --white: #ffffff;
-}
-
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    -webkit-tap-highlight-color: transparent;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-    font-family: "Segoe UI", Roboto, Arial, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #292b35;
 }
 
-button, input {
-    font: inherit;
-}
-
-button {
-    cursor: pointer;
-}
-
-.hidden {
-    display: none !important;
-}
-
-/* SPLASH SCREEN */
-
-#splash {
-    position: fixed;
-    inset: 0;
-    background: #193e6b;
-    z-index: 9999;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    transition: opacity .5s ease, visibility .5s ease;
-}
-
-#splash.hide {
-    opacity: 0;
-    visibility: hidden;
-}
-
-.splash-icon {
-    width: 82px;
-    height: 82px;
-    background: #111;
-    border-radius: 23px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 12px 35px #0004;
-}
-
-.splash-icon span {
-    font-size: 22px;
-    color: white;
-    font-weight: 900;
-    font-style: italic;
-}
-
-.splash-icon b {
-    color: #23bfd0;
-}
-
-.splash-name {
-    color: #fff;
-    font-size: 10px;
-    letter-spacing: 2px;
-    margin-top: 16px;
-}
-
-.loader {
-    width: 100px;
-    height: 3px;
-    background: #ffffff35;
-    border-radius: 20px;
-    margin-top: 25px;
-    overflow: hidden;
-}
-
-.loader:after {
-    content: "";
-    display: block;
-    width: 40%;
-    height: 100%;
-    background: #2bc8d3;
-    animation: load 1s infinite;
-}
-
-@keyframes load {
-    from { transform: translateX(-110%); }
-    to { transform: translateX(260%); }
-}
-
-/* APP LAYOUT */
-
-.app {
-    width: 100%;
-    max-width: 600px;
-    min-height: 100vh;
-    margin: auto;
-    background: var(--bg);
-    display: flex;
-    flex-direction: column;
+.container {
+  width: 100%;
+  max-width: 480px;
+  margin: auto;
+  padding: 22px 20px;
 }
 
 /* HEADER */
-
 .header {
-    padding: 18px 20px 15px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
 }
 
 .brand {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.brand-symbol {
-    font-size: 36px;
-    font-weight: 900;
-    font-style: italic;
-    color: #079ca3;
-    line-height: 1;
-}
-
-.brand-name {
-    font-size: 27px;
-    font-weight: 800;
-    letter-spacing: -1.5px;
-    color: #149ca7;
+  font-size: 29px;
+  font-weight: bold;
+  color: #159da0;
+  letter-spacing: -1px;
 }
 
 .secure {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    padding: 9px 12px;
-    border-radius: 30px;
-    background: #e3f6f4;
-    color: #087e81;
-    font-size: 10px;
-    font-weight: 700;
-    white-space: nowrap;
+  background: #d8f5f1;
+  color: #168d8d;
+  padding: 12px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: bold;
 }
 
-.secure-icon {
-    font-size: 15px;
+/* BANNER */
+.banner {
+  height: 170px;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 30px;
+  position: relative;
+  background:
+    linear-gradient(90deg, #182b3caa, #182b3c22),
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085")
+    center/cover;
+  display: flex;
+  align-items: center;
+  padding: 25px;
 }
 
-/* HERO BANNER */
-
-.hero {
-    height: 165px;
-    margin: 0 17px 22px;
-    border-radius: 16px;
-    overflow: hidden;
-    position: relative;
-    display: flex;
-    align-items: center;
-    padding: 24px;
-    background:
-        linear-gradient(90deg, #152b39eF 0%, #152b3980 60%, #152b3930 100%),
-        linear-gradient(135deg, #96704c, #303b43 55%, #192c3a);
-    box-shadow: 0 4px 13px #00000012;
+.banner h1 {
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+  text-shadow: 0 2px 5px #0008;
 }
 
-.hero:before {
-    content: "";
-    position: absolute;
-    right: -20px;
-    top: 20px;
-    width: 230px;
-    height: 110px;
-    background: linear-gradient(140deg, #d3d4d0, #68747c);
-    transform: skew(-15deg) rotate(-8deg);
-    border-radius: 8px;
-    box-shadow: 0 12px 15px #0005;
+/* MAIN CARD */
+.card {
+  border: 1px solid #eeeeee;
+  border-radius: 18px;
+  padding: 27px 25px;
+  margin-bottom: 18px;
 }
 
-.hero:after {
-    content: "";
-    position: absolute;
-    right: 30px;
-    bottom: 17px;
-    width: 65px;
-    height: 53px;
-    background: linear-gradient(120deg, #343c43, #101a21);
-    border-radius: 8px 8px 20px 20px;
-    box-shadow: 0 7px 12px #0007;
-}
-
-.hero-content {
-    position: relative;
-    z-index: 2;
-}
-
-.hero-content small {
-    color: #8be4e2;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 2px;
-}
-
-.hero-content h1 {
-    font-size: 25px;
-    line-height: 1.2;
-    color: white;
-    margin-top: 10px;
-    font-weight: 800;
-}
-
-/* MAIN CONTENT */
-
-.content {
-    padding: 0 17px;
-    flex: 1;
-}
-
-/* WELCOME CARD */
-
-.welcome-card {
-    background: white;
-    border: 1px solid #eeeeef;
-    border-radius: 17px;
-    padding: 25px 21px 22px;
-    box-shadow: 0 3px 12px #00000008;
-}
-
-.welcome-card h2 {
-    font-size: 25px;
-    letter-spacing: -.5px;
-    margin-bottom: 22px;
-    font-weight: 750;
+.card h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
 }
 
 .description {
-    font-size: 15px;
-    line-height: 1.7;
-    color: #656b76;
-    margin-bottom: 23px;
+  color: #777781;
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 30px;
 }
 
-.field-label {
-    font-size: 13px;
-    font-weight: 700;
-    display: block;
-    margin-bottom: 10px;
+.label {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 15px;
 }
 
-.domain-wrap {
-    height: 55px;
-    border: 2px solid #f1b78e;
-    border-radius: 11px;
-    display: flex;
-    align-items: center;
-    padding: 0 14px;
-    gap: 12px;
-    transition: .2s;
+.token-box {
+  display: flex;
+  align-items: center;
+  border: 2px solid #f1b58c;
+  border-radius: 12px;
+  height: 66px;
+  padding: 0 17px;
+  margin-bottom: 24px;
 }
 
-.domain-wrap:focus-within {
-    border-color: var(--orange);
-    box-shadow: 0 0 0 3px #f0781815;
+.token-box span {
+  font-size: 23px;
+  margin-right: 15px;
+  color: #555;
 }
 
-.domain-icon {
-    font-size: 21px;
-    color: #4f5964;
+.token-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 17px;
+  background: transparent;
+  color: #333;
 }
 
-.domain-wrap input {
-    width: 100%;
-    height: 100%;
-    border: 0;
-    outline: 0;
-    background: transparent;
-    color: #343943;
-    font-size: 15px;
-    min-width: 0;
+.token-box input::placeholder {
+  color: #777;
 }
 
-.domain-wrap input::placeholder {
-    color: #8b8b94;
+/* BUTTONS */
+.btn-main {
+  width: 100%;
+  height: 66px;
+  border: none;
+  border-radius: 13px;
+  background: #f36b0a;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
 }
 
-/* ORANGE BUTTON */
-
-.primary-button {
-    width: 100%;
-    height: 56px;
-    background: linear-gradient(135deg, #f18a20, #ee680b);
-    border: 0;
-    border-radius: 11px;
-    color: white;
-    font-size: 16px;
-    font-weight: 800;
-    letter-spacing: .5px;
-    margin-top: 19px;
-    box-shadow: 0 4px 9px #f078182b;
-    transition: .2s;
+.or {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 18px 0;
+  color: #777;
+  font-weight: bold;
 }
 
-.primary-button:active {
-    transform: scale(.98);
+.or::before,
+.or::after {
+  content: "";
+  height: 1px;
+  background: #ddd;
+  flex: 1;
 }
 
-.primary-button:disabled {
-    opacity: .7;
+.btn-qr {
+  width: 100%;
+  height: 66px;
+  border: 2px solid #e4e4e4;
+  border-radius: 12px;
+  background: white;
+  color: #333;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
 }
 
-/* DIVIDER */
-
-.divider {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin: 20px 0;
-    font-size: 12px;
-    font-weight: 700;
-    color: #636975;
+#reader {
+  margin-top: 15px;
 }
 
-.divider:before,
-.divider:after {
-    content: "";
-    height: 1px;
-    background: #e7e7eb;
-    flex: 1;
+#reader video {
+  width: 100%;
+  border-radius: 12px;
 }
 
-/* QR BUTTON */
-
-.qr-button {
-    width: 100%;
-    min-height: 57px;
-    border: 1px solid #dedee4;
-    background: white;
-    border-radius: 11px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 12px;
-    color: #30343e;
-    font-weight: 800;
-    font-size: 14px;
-    transition: .2s;
+/* NOTICE */
+.notice {
+  border: 1px solid #eee;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  margin-top: 18px;
 }
 
-.qr-button:active {
-    background: #f3f8f8;
-    border-color: var(--primary);
+.check {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #168e91;
+  color: white;
+  display: grid;
+  place-items: center;
 }
 
-.qr-icon {
-    font-size: 23px;
-    color: var(--primary);
-}
-
-/* INTEGRITY CARD */
-
-.integrity-card {
-    display: flex;
-    align-items: flex-start;
-    gap: 13px;
-    padding: 20px 17px;
-    background: #fff;
-    border: 1px solid #eeeeef;
-    border-radius: 15px;
-    margin-top: 16px;
-    box-shadow: 0 3px 12px #00000006;
-}
-
-.check-icon {
-    width: 27px;
-    height: 27px;
-    flex-shrink: 0;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #07888b;
-    color: white;
-    font-size: 14px;
-    font-weight: 900;
-}
-
-.integrity-text {
-    font-size: 12px;
-    color: #68707c;
-    line-height: 1.6;
-}
-
-.integrity-text strong {
-    color: #414955;
+.notice p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #62626c;
 }
 
 /* FOOTER */
-
 .footer {
-    margin-top: 19px;
-    border-top: 1px solid #e9e9ed;
-    padding: 20px 15px 30px;
-    text-align: center;
-    background: #fff;
+  text-align: center;
+  border-top: 1px solid #eee;
+  padding: 25px 10px;
+  margin-top: 20px;
 }
 
-.safe-status {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 8px;
-    color: #16868b;
-    font-size: 12px;
-    font-weight: 700;
-    margin-bottom: 27px;
+.footer-status {
+  color: #168e91;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 35px;
 }
 
 .footer-links {
-    display: flex;
-    justify-content: center;
-    gap: 32px;
+  display: flex;
+  justify-content: center;
+  gap: 45px;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: underline;
 }
 
-.footer-links button {
-    border: 0;
-    background: none;
-    text-decoration: underline;
-    color: #41434b;
-    font-size: 12px;
-    font-weight: 700;
+#message {
+  font-size: 13px;
+  color: #168e91;
+  margin-top: 12px;
 }
 
-/* LOGIN PAGE */
-
-.login-page {
-    padding: 28px 18px;
-}
-
-.back-link {
-    border: 0;
-    background: none;
-    color: var(--primary);
-    font-size: 14px;
-    font-weight: 700;
-    margin-bottom: 24px;
-}
-
-.login-card {
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 23px 20px;
-}
-
-.login-card h2 {
-    font-size: 23px;
-    margin-bottom: 9px;
-}
-
-.login-card p {
-    color: var(--muted);
-    font-size: 13px;
-    line-height: 1.6;
-    margin-bottom: 25px;
-}
-
-.login-field {
-    margin-bottom: 18px;
-}
-
-.login-field label {
-    display: block;
-    font-size: 12px;
-    font-weight: 700;
-    margin-bottom: 9px;
-}
-
-.login-field input {
-    height: 52px;
-    width: 100%;
-    border: 1px solid #dedfe5;
-    border-radius: 9px;
-    padding: 0 14px;
-    outline: none;
-    font-size: 14px;
-}
-
-.login-field input:focus {
-    border-color: var(--primary);
-}
-
-.login-submit {
-    width: 100%;
-    height: 53px;
-    border: 0;
-    border-radius: 10px;
-    color: white;
-    background: var(--orange);
-    font-weight: 800;
-    margin-top: 6px;
-}
-
-/* SCANNER */
-
-.scanner {
-    position: fixed;
-    inset: 0;
-    z-index: 5000;
-    background: #0d1723;
-    color: white;
-    display: flex;
-    flex-direction: column;
-}
-
-.scanner-header {
-    height: 65px;
-    display: flex;
-    align-items: center;
-    gap: 18px;
-    padding: 0 20px;
-    background: #142333;
-}
-
-.scanner-header button {
-    background: none;
-    border: 0;
-    color: white;
-    font-size: 26px;
-}
-
-.scanner-body {
-    flex: 1;
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-}
-
-.camera-box {
-    width: 100%;
-    max-width: 380px;
-    aspect-ratio: 1;
-    border-radius: 16px;
-    background: #192b3d;
-    overflow: hidden;
-    position: relative;
-}
-
-.camera-box video {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.camera-frame {
-    position: absolute;
-    left: 12%;
-    top: 28%;
-    width: 76%;
-    height: 44%;
-    border: 2px solid #29d0ce;
-    border-radius: 10px;
-    box-shadow: 0 0 0 999px #0005;
-}
-
-.scanner-info {
-    margin-top: 23px;
-    color: #d0d9e2;
-    text-align: center;
-    font-size: 12px;
-    line-height: 1.7;
-}
-
-.scanner-status {
-    margin-top: 15px;
-    color: #3bd3ce;
-    font-size: 12px;
-    text-align: center;
-}
-
-.scanner-bottom {
-    padding: 20px;
-    background: #142333;
-}
-
-.scanner-bottom button {
-    width: 100%;
-    height: 49px;
-    border: 0;
-    border-radius: 9px;
-    font-weight: 800;
-    color: #163b51;
-    background: white;
-}
-
-/* NOTIFICATION */
-
-.toast {
-    position: fixed;
-    z-index: 9000;
-    bottom: 25px;
-    left: 50%;
-    transform: translateX(-50%);
-    background: #263746;
-    color: white;
-    padding: 13px 19px;
-    border-radius: 10px;
-    font-size: 12px;
-    max-width: 90%;
-    text-align: center;
-    box-shadow: 0 5px 20px #0003;
-}
-
-/* RESPONSIVE */
-
-@media(min-width: 601px) {
-    body {
-        background: #e9edf2;
-    }
-
-    .app {
-        box-shadow: 0 0 35px #0000000b;
-    }
-}
-
-@media(max-width: 360px) {
-    .brand-name {
-        font-size: 23px;
-    }
-
-    .secure {
-        font-size: 9px;
-        padding: 8px;
-    }
-
-    .hero {
-        height: 145px;
-    }
-
-    .welcome-card {
-        padding: 20px 16px;
-    }
-
-    .welcome-card h2 {
-        font-size: 22px;
-    }
+@media(max-width:360px) {
+  .brand {font-size:23px}
+  .secure {font-size:10px}
+  .banner h1 {font-size:26px}
+  .card h2 {font-size:24px}
 }
 </style>
 </head>
 
 <body>
 
-<div id="splash">
-    <div class="splash-icon">
-        <span>Exam<b>Bro</b></span>
+<div class="container">
+
+  <header class="header">
+    <div class="brand">e. e-ujian</div>
+    <div class="secure">◎ Secure Connection</div>
+  </header>
+
+  <section class="banner">
+    <h1>BYPASS UJIAN</h1>
+  </section>
+
+  <section class="card">
+
+    <h2>Selamat Datang</h2>
+
+    <p class="description">
+      Silakan masukkan token ujian Anda
+      untuk memulai ujian dengan
+      integritas tinggi.
+    </p>
+
+    <label class="label">Token Ujian</label>
+
+    <div class="token-box">
+      <span>◎</span>
+      <input
+        type="text"
+        id="token"
+        placeholder="Masukan Token"
+      >
     </div>
-    <div class="splash-name">CBT EXAM BROWSER</div>
-    <div class="loader"></div>
-</div>
 
-<div class="app">
+    <button class="btn-main" onclick="masuk()">
+      MASUK
+    </button>
 
-    <!-- HEADER -->
+    <div class="or">ATAU</div>
 
-    <header class="header">
-        <div class="brand">
-            <div class="brand-symbol">e.</div>
-            <div class="brand-name">e-ujian</div>
-        </div>
+    <button class="btn-qr" onclick="scanQR()">
+      ▦ &nbsp; SCAN KODE QR
+    </button>
 
-        <div class="secure">
-            <span class="secure-icon">◉</span>
-            Secure Connection
-        </div>
-    </header>
+    <div id="reader"></div>
+    <div id="message"></div>
 
-    <!-- DOMAIN PAGE -->
+  </section>
 
-    <main id="domainPage">
+  <section class="notice">
+    <div class="check">✓</div>
+    <p>
+      Pastikan Anda berada di lingkungan
+      yang tenang. Gunakan sistem ujian
+      sesuai ketentuan penyelenggara.
+    </p>
+  </section>
 
-        <section class="hero">
-            <div class="hero-content">
-                <small>EXAMBRO DIGITAL SYSTEM</small>
-                <h1>CBT Exam Browser</h1>
-            </div>
-        </section>
+  <footer class="footer">
 
-        <div class="content">
+    <div class="footer-status">
+      ♙ Safe Browser Mode Active · Professional & Secure
+    </div>
 
-            <section class="welcome-card">
+    <div class="footer-links">
+      <span>Privacy Policy</span>
+      <span>Support</span>
+    </div>
 
-                <h2>Selamat Datang</h2>
-
-                <p class="description">
-                    Silakan masukkan domain sekolah Anda
-                    untuk memulai ujian dengan integritas
-                    tinggi.
-                </p>
-
-                <form id="domainForm">
-
-                    <label class="field-label" for="domain">
-                        Domain Sekolah
-                    </label>
-
-                    <div class="domain-wrap">
-                        <span class="domain-icon">◎</span>
-
-                        <input
-                            id="domain"
-                            type="text"
-                            placeholder="ujian.sekolah.sch.id"
-                            autocomplete="url"
-                            required
-                        >
-                    </div>
-
-                    <button class="primary-button" type="submit">
-                        MASUK
-                    </button>
-
-                </form>
-
-                <div class="divider">ATAU</div>
-
-                <button class="qr-button" id="openScanner">
-                    <span class="qr-icon">▦</span>
-                    SCAN KODE QR
-                </button>
-
-            </section>
-
-            <section class="integrity-card">
-                <div class="check-icon">✓</div>
-
-                <div class="integrity-text">
-                    <strong>Pastikan Anda berada di lingkungan yang tenang.</strong>
-                    Browser ini dirancang untuk mendukung
-                    pelaksanaan ujian dengan menjaga
-                    integritas akademik.
-                </div>
-            </section>
-
-        </div>
-
-    </main>
-
-    <!-- LOGIN PAGE -->
-
-    <main id="loginPage" class="login-page hidden">
-
-        <button class="back-link" id="backDomain">
-            ← Kembali
-        </button>
-
-        <section class="login-card">
-
-            <h2>Login Peserta</h2>
-
-            <p>
-                Masukkan NISN dan password yang telah
-                diberikan oleh pihak sekolah.
-            </p>
-
-            <form id="loginForm">
-
-                <div class="login-field">
-                    <label for="nisn">NISN</label>
-                    <input
-                        id="nisn"
-                        type="text"
-                        inputmode="numeric"
-                        autocomplete="username"
-                        placeholder="Masukkan NISN"
-                        required
-                    >
-                </div>
-
-                <div class="login-field">
-                    <label for="password">Password</label>
-                    <input
-                        id="password"
-                        type="password"
-                        autocomplete="current-password"
-                        placeholder="Masukkan password"
-                        required
-                    >
-                </div>
-
-                <button class="login-submit" type="submit">
-                    MASUK KE UJIAN
-                </button>
-
-            </form>
-
-        </section>
-
-        <section class="integrity-card">
-            <div class="check-icon">✓</div>
-            <div class="integrity-text">
-                Gunakan akun peserta masing-masing.
-                Pastikan data login sesuai dengan
-                informasi dari sekolah.
-            </div>
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-
-    <footer class="footer">
-        <div class="safe-status">
-            <span>♙</span>
-            Safe Browser Mode Active · Professional & Secure
-        </div>
-
-        <div class="footer-links">
-            <button id="privacyButton">Privacy Policy</button>
-            <button id="supportButton">Support</button>
-        </div>
-    </footer>
+  </footer>
 
 </div>
-
-<!-- QR SCANNER -->
-
-<section class="scanner hidden" id="scanner">
-
-    <header class="scanner-header">
-        <button id="closeScanner">‹</button>
-        <strong>Scan Kode QR</strong>
-    </header>
-
-    <div class="scanner-body">
-
-        <div class="camera-box">
-            <video id="camera" autoplay muted playsinline></video>
-            <div class="camera-frame"></div>
-        </div>
-
-        <p class="scanner-info">
-            Arahkan kamera ke kode QR sekolah.
-            Pastikan kode berada di dalam kotak
-            pemindaian.
-        </p>
-
-        <div class="scanner-status" id="scannerStatus">
-            Menyiapkan kamera...
-        </div>
-
-    </div>
-
-    <div class="scanner-bottom">
-        <button id="stopScanner">TUTUP PEMINDAI</button>
-    </div>
-
-</section>
-
-<div id="toastArea"></div>
 
 <script>
-"use strict";
+function masuk() {
+  const token = document.getElementById("token").value.trim();
+  const message = document.getElementById("message");
 
-/* CONFIGURATION */
+  if (!token) {
+    message.textContent = "Silakan masukkan token terlebih dahulu.";
+    return;
+  }
 
-const CONFIG = {
-    apiBase: "",
-    loginEndpoint: "/login"
-};
-
-/* ELEMENTS */
-
-const $ = id => document.getElementById(id);
-
-let cameraStream = null;
-let scanInterval = null;
-let detector = null;
-let scanning = false;
-
-/* SPLASH SCREEN */
-
-function hideSplash() {
-    const splash = $("splash");
-
-    if (!splash) return;
-
-    splash.classList.add("hide");
-
-    setTimeout(() => {
-        splash.remove();
-    }, 550);
+  message.textContent =
+    "Token dimasukkan. Hubungkan backend resmi untuk validasi.";
 }
 
-window.addEventListener("load", () => {
-    setTimeout(hideSplash, 800);
-});
+async function scanQR() {
+  const reader = document.getElementById("reader");
+  const message = document.getElementById("message");
 
-setTimeout(hideSplash, 2500);
+  if (!("BarcodeDetector" in window)) {
+    message.textContent =
+      "Browser ini belum mendukung pemindai QR.";
+    return;
+  }
 
-/* TOAST */
+  let stream;
 
-function toast(message) {
-    const area = $("toastArea");
-    area.innerHTML = "";
+  try {
+    const detector = new BarcodeDetector({
+      formats: ["qr_code"]
+    });
 
-    const item = document.createElement("div");
-    item.className = "toast";
-    item.textContent = message;
+    stream = await navigator.mediaDevices.getUserMedia({
+      video: { facingMode: "environment" }
+    });
 
-    area.appendChild(item);
+    const video = document.createElement("video");
+    video.srcObject = stream;
+    video.setAttribute("playsinline", true);
+    reader.replaceChildren(video);
 
-    setTimeout(() => item.remove(), 3000);
-}
+    await video.play();
 
-/* DOMAIN VALIDATION */
+    async function cariQR() {
+      if (video.readyState >= 2) {
+        const hasil = await detector.detect(video);
 
-function normalizeDomain(value) {
-    let domain = value.trim();
+        if (hasil.length > 0) {
+          document.getElementById("token").value =
+            hasil[0].rawValue;
 
-    if (!domain) {
-        throw new Error("Domain sekolah harus diisi.");
-    }
+          message.textContent = "QR berhasil dibaca.";
 
-    if (!/^https?:\/\//i.test(domain)) {
-        domain = "https://" + domain;
-    }
-
-    let url;
-
-    try {
-        url = new URL(domain);
-    } catch {
-        throw new Error("Format domain tidak valid.");
-    }
-
-    if (
-        !["http:", "https:"].includes(url.protocol) ||
-        !url.hostname.includes(".") ||
-        url.username ||
-        url.password
-    ) {
-        throw new Error("Masukkan domain sekolah yang valid.");
-    }
-
-    return url.origin + url.pathname.replace(/\/$/, "");
-}
-
-/* DOMAIN FORM */
-
-$("domainForm").addEventListener("submit", event => {
-    event.preventDefault();
-
-    try {
-        const domain = normalizeDomain($("domain").value);
-
-        sessionStorage.setItem("school_domain", domain);
-
-        $("domainPage").classList.add("hidden");
-        $("loginPage").classList.remove("hidden");
-
-        window.scrollTo(0, 0);
-
-    } catch (error) {
-        toast(error.message);
-    }
-});
-
-/* BACK TO DOMAIN */
-
-$("backDomain").addEventListener("click", () => {
-    $("loginPage").classList.add("hidden");
-    $("domainPage").classList.remove("hidden");
-    window.scrollTo(0, 0);
-});
-
-/* LOGIN */
-
-$("loginForm").addEventListener("submit", async event => {
-    event.preventDefault();
-
-    const nisn = $("nisn").value.trim();
-    const password = $("password").value;
-    const domain = sessionStorage.getItem("school_domain");
-
-    if (!nisn || !password || !domain) {
-        toast("Lengkapi seluruh data.");
-        return;
-    }
-
-    if (!CONFIG.apiBase) {
-        toast("Server autentikasi sekolah belum dihubungkan.");
-        return;
-    }
-
-    const button = document.querySelector(".login-submit");
-
-    button.disabled = true;
-    button.textContent = "MEMERIKSA...";
-
-    try {
-        const response = await fetch(
-            CONFIG.apiBase + CONFIG.loginEndpoint,
-            {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify({
-                    domain,
-                    nisn,
-                    password
-                })
-            }
-        );
-
-        const result = await response.json();
-
-        if (!response.ok) {
-            throw new Error(result.message || "Login gagal.");
+          stream.getTracks().forEach(track => track.stop());
+          reader.replaceChildren();
+          return;
         }
+      }
 
-        if (!result.token) {
-            throw new Error("Token autentikasi tidak tersedia.");
-        }
-
-        sessionStorage.setItem("exambro_token", result.token);
-
-        if (result.redirect) {
-            const destination = new URL(result.redirect, domain);
-
-            if (destination.origin !== new URL(domain).origin) {
-                throw new Error("Alamat tujuan tidak sesuai domain sekolah.");
-            }
-
-            window.location.href = destination.href;
-        } else {
-            toast("Login berhasil.");
-        }
-
-    } catch (error) {
-        toast(error.message || "Gagal menghubungi server.");
-    } finally {
-        button.disabled = false;
-        button.textContent = "MASUK KE UJIAN";
+      requestAnimationFrame(cariQR);
     }
-});
 
-/* QR SCANNER */
+    cariQR();
 
-$("openScanner").addEventListener("click", openScanner);
-$("closeScanner").addEventListener("click", closeScanner);
-$("stopScanner").addEventListener("click", closeScanner);
+  } catch (error) {
+    if (stream) {
+      stream.getTracks().forEach(track => track.stop());
+    }
 
-async function openScanner() {
-    $("scanner").classList.remove("hidden");
-    $("scannerStatus").textContent = "Meminta izin kamera...";
-
-    await startCamera();
+    message.textContent =
+      "Kamera tidak dapat diakses. Periksa izin kamera.";
+  }
 }
-
-async function startCamera() {
-    stopCamera();
-
-    if (!navigator.mediaDevices?.getUserMedia) {
-        $("scannerStatus").textContent =
-            "Browser tidak mendukung akses kamera.";
-        return;
-    }
-
-    try {
-        cameraStream = await navigator.mediaDevices.getUserMedia({
-            audio: false,
-            video: {
-                facingMode: { ideal: "environment" }
-            }
-        });
-
-        $("camera").srcObject = cameraStream;
-        await $("camera").play();
-
-        if (!("BarcodeDetector" in window)) {
-            $("scannerStatus").textContent =
-                "Pemindai QR tidak didukung browser ini. Gunakan Chrome Android terbaru.";
-            return;
-        }
-
-        detector = new BarcodeDetector({
-            formats: ["qr_code"]
-        });
-
-        scanning = true;
-
-        $("scannerStatus").textContent =
-            "Kamera aktif. Arahkan ke kode QR.";
-
-        scanInterval = setInterval(readQR, 350);
-
-    } catch (error) {
-        $("scannerStatus").textContent =
-            error.name === "NotAllowedError"
-                ? "Izin kamera ditolak. Aktifkan izin kamera."
-                : "Kamera tidak dapat diakses.";
-    }
-}
-
-async function readQR() {
-    if (!scanning || !$("camera").videoWidth) return;
-
-    try {
-        const results = await detector.detect($("camera"));
-
-        if (!results.length) return;
-
-        scanning = false;
-
-        const value = results[0].rawValue;
-
-        handleQR(value);
-
-    } catch (error) {
-        console.warn("QR scanner:", error);
-    }
-}
-
-/* QR RESULT */
-
-function handleQR(value) {
-    try {
-        const domain = normalizeDomain(value);
-
-        $("domain").value = domain;
-
-        sessionStorage.setItem("school_domain", domain);
-
-        closeScanner();
-
-        $("domainPage").classList.add("hidden");
-        $("loginPage").classList.remove("hidden");
-
-        toast("Domain sekolah berhasil dipindai.");
-
-    } catch {
-        $("scannerStatus").textContent =
-            "QR terbaca, tetapi isinya bukan domain yang valid.";
-        scanning = true;
-    }
-}
-
-/* CAMERA CLEANUP */
-
-function stopCamera() {
-    scanning = false;
-
-    if (scanInterval) {
-        clearInterval(scanInterval);
-        scanInterval = null;
-    }
-
-    if (cameraStream) {
-        cameraStream.getTracks().forEach(track => track.stop());
-        cameraStream = null;
-    }
-
-    $("camera").srcObject = null;
-}
-
-function closeScanner() {
-    stopCamera();
-    $("scanner").classList.add("hidden");
-}
-
-document.addEventListener("visibilitychange", () => {
-    if (document.hidden) stopCamera();
-});
-
-window.addEventListener("pagehide", stopCamera);
-
-/* FOOTER ACTIONS */
-
-$("privacyButton").addEventListener("click", () => {
-    toast("Kebijakan privasi ExamBro.");
-});
-
-$("supportButton").addEventListener("click", () => {
-    toast("Silakan hubungi administrator sekolah.");
-});
 </script>
 
 </body>
